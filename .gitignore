@@ -1,0 +1,86 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+.conda/
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VSCode, PyCharm & IDE settings
+.vscode/
+.idea/
+*.iml
+
+# PyCharm-specific
+# (If you want to keep run configurations, remove `.idea/runConfigurations`)
+.idea/
+*.iws
+*.ipr
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+pytest_cache/
+
+# mypy, pytype, pyre
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# pyenv
+.python-version
+
+# Temporary files
+*.swp
+*~
+
+# Notebook / plot output
+*.png
+*.pdf
+*.svg
+*.eps
+*.mp4
+
+# Local credentials or config
+.env
+.env.*
+.secret
+.secrets
